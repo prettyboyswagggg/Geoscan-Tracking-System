@@ -1,0 +1,39 @@
+# Core
+numpy==1.26.4
+opencv-python==4.11.0.86
+pillow==12.2.0
+
+# PyTorch — на Mac M4 ставится через pip (MPS поддерживается из коробки)
+torch==2.11.0
+torchvision==0.26.0
+
+# YOLO / detection
+ultralytics==8.4.47
+ultralytics-thop==2.0.19
+# OpenAI CLIP — нужен YOLOWorld.set_classes(); ставится из git, не с PyPI.
+# При первом запуске докачает веса ViT-B/32 (~340 МБ) в ~/.cache/clip/.
+clip @ git+https://github.com/ultralytics/CLIP.git
+ftfy==6.3.1
+
+# Drone SDK
+pioneer-sdk==0.6.0
+pymavlink==2.4.37
+pyserial==3.5
+
+# Translation
+argostranslate==1.11.0
+ctranslate2==4.7.1
+sentencepiece==0.2.1
+sacremoses==0.1.1
+
+# Evaluate / plotting
+matplotlib==3.10.9
+scipy==1.15.3
+polars==1.40.1
+
+# Misc
+requests==2.33.1
+tqdm==4.67.3
+psutil==7.2.2
+pydantic==2.13.4
+PyYAML==6.0.3
